@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AngApp.AppHost/AngApp.AppHost.csproj" />
+  <Project Path="angapp.client/angapp.client.esproj">
+    <Build />
+  </Project>
+  <Project Path="AngApp.Server/AngApp.Server.csproj" />
+  <Project Path="AngApp.ServiceDefaults/AngApp.ServiceDefaults.csproj" />
+</Solution>

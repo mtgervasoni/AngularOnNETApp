@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "AngApp.AppHost/AngApp.AppHost.csproj"
+  }
+}
